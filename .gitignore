@@ -1,0 +1,24 @@
+# Environment Variables
+.env
+
+# Node.js
+node_modules/
+package-lock.json
+
+# WhatsApp Web JS
+.wwebjs_auth/
+.wwebjs_cache/
+
+# Python
+__pycache__/
+*.pyc
+python-service/__pycache__/
+
+# Dependencies & Binaries
+ffmpeg-*/
+ffmpeg-*-essentials_build/
+*.exe
+
+# OS generated files
+.DS_Store
+Thumbs.db

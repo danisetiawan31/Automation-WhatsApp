@@ -1,0 +1,5 @@
+{
+  "!help": "Berikut adalah daftar command yang tersedia:\n!help - Menampilkan menu bantuan\n!rekening - Menampilkan informasi rekening\n!ping - Mengecek status bot\n!clear - Menghapus riwayat percakapan dengan bot\n\nKamu juga bisa mengatur reminder! Contoh:\n\"ingatkan aku jam 3 sore buat meeting\"\n\"tolong ingatkan besok pagi kalau ada kiriman\"",
+  "!rekening": "Berikut informasi rekening untuk pembayaran:\nBCA: 1234567890 a.n Ahmad Dhani Setiawan",
+  "!ping": "Pong! Bot sedang aktif dan berjalan dengan baik."
+}
